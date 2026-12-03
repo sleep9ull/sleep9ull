@@ -10,9 +10,9 @@ I stay close to user and product data: find the signal, dig for opportunity, the
 
 At work: AI PM on [Viba](https://apps.apple.com/us/app/viba-me-see-your-vibe), the company’s AI Styling Agent. I turn data into product changes, connect ops–product–eng end to end, and ship through CMS and agents with light engineering. I also own commercialization: infrastructure, in-product surfaces, and measurement.
 
-On my own: [Becomi: AI Success Journal](https://sleep9ull.com/becomi/), an iOS AI journal app for iPhone that turns daily small wins into structured growth cards. I’m exploring what AI generation can bring to familiar needs: easier capture, cards made from everyday experiences, and small challenges that invite a next step. Over time, those notes also build a personal profile and memory to inform future suggestions.
+On my own: [Becomi: AI Success Journal](https://sleep9ull.com/becomi/), an AI success journal for iPhone (iOS 18+) that turns daily small wins into structured growth cards. I’m exploring what AI generation can bring to familiar needs: easier capture, cards made from everyday experiences, and small challenges that invite a next step. Over time, those notes also build a personal profile and memory to inform future suggestions.
 
-Becomi is an AI success journal for iPhone (iOS 18+): 30-second capture, structured cards, tailored micro-challenges, and local personal memory — not a chatbot thread. [Product page](https://sleep9ull.com/becomi/) · [App comparison](https://sleep9ull.com/becomi/best-small-wins-journal-apps-iphone/) · [App Store](https://apps.apple.com/us/app/becomi-ai-success-journal/id6837858011)
+[Product page](https://sleep9ull.com/becomi/) · [App comparison](https://sleep9ull.com/becomi/best-small-wins-journal-apps-iphone/) · [App Store](https://apps.apple.com/us/app/becomi-ai-success-journal/id6837858011)
 
 I’m also building an evaluation loop for its AI workflows: defining quality metrics, observing generations, tracing issues through real usage data, and turning them into evaluation cases to test improvements to prompts, model choices, and generation flows.
 
