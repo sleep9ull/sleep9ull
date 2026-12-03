@@ -10,7 +10,7 @@ I stay close to user and product data: find the signal, dig for opportunity, the
 
 At work: AI PM on [Viba](https://apps.apple.com/us/app/viba-me-see-your-vibe), the company’s AI Styling Agent. I turn data into product changes, connect ops–product–eng end to end, and ship through CMS and agents with light engineering. I also own commercialization: infrastructure, in-product surfaces, and measurement.
 
-On my own: [Becomi: AI Success Journal](https://sleep9ull.com/becomi/), an AI success journal for iPhone (iOS 18+) that turns daily small wins into structured growth cards. I’m exploring what AI generation can bring to familiar needs: easier capture, cards made from everyday experiences, and small challenges that invite a next step. Over time, those notes also build a personal profile and memory to inform future suggestions.
+On my own: [Becomi: AI Success Journal](https://sleep9ull.com/becomi/) — an AI journal app for iPhone (iOS 18+) that turns daily small wins into structured growth cards. I’m exploring what AI generation can bring to familiar needs: easier capture, cards made from everyday experiences, and small challenges that invite a next step. Over time, those notes also build a personal profile and memory to inform future suggestions.
 
 [Product page](https://sleep9ull.com/becomi/) · [App comparison](https://sleep9ull.com/becomi/best-small-wins-journal-apps-iphone/) · [App Store](https://apps.apple.com/us/app/becomi-ai-success-journal/id6837858011)
 
